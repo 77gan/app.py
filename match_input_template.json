@@ -1,0 +1,78 @@
+{
+  "match": {
+    "home_team": "France",
+    "away_team": "Senegal",
+    "tournament": "WorldCup",
+    "round_number": 1,
+    "neutral": true
+  },
+  "odds": {
+    "home_odds": 1.70,
+    "draw_odds": 3.60,
+    "away_odds": 5.00,
+    "opening_home_odds": 1.78,
+    "opening_draw_odds": 3.50,
+    "opening_away_odds": 4.80
+  },
+  "markets": {
+    "opening_handicap": -0.50,
+    "current_handicap": -0.75,
+    "opening_total_goals": 2.25,
+    "current_total_goals": 2.50
+  },
+  "team_stats": {
+    "home_xg_for_avg": 1.85,
+    "home_xg_against_avg": 0.95,
+    "away_xg_for_avg": 1.25,
+    "away_xg_against_avg": 1.10,
+    "home_scored_avg": null,
+    "home_conceded_avg": null,
+    "away_scored_avg": null,
+    "away_conceded_avg": null
+  },
+  "injuries": {
+    "home_goalkeeper_missing": false,
+    "home_defender_missing": false,
+    "home_midfielder_missing": false,
+    "home_striker_missing": false,
+    "away_goalkeeper_missing": false,
+    "away_defender_missing": true,
+    "away_midfielder_missing": false,
+    "away_striker_missing": false
+  },
+  "motivation": {
+    "home_must_win": true,
+    "away_must_win": false,
+    "home_draw_acceptable": false,
+    "away_draw_acceptable": true,
+    "home_rotation_risk": false,
+    "away_rotation_risk": false
+  },
+  "weather_fitness": {
+    "temperature_c": null,
+    "humidity": null,
+    "wind_speed": null,
+    "rain_mm": null,
+    "high_temperature": false,
+    "high_humidity": false,
+    "strong_wind": false,
+    "rain": false,
+    "home_rest_days": 5,
+    "away_rest_days": 4,
+    "home_travel_km": 1200,
+    "away_travel_km": 3600
+  },
+  "tarot": {
+    "tarot_enabled": true,
+    "tarot_pick": "home_win",
+    "tarot_strength": 1.0
+  },
+  "auto_fetch": {
+    "odds": false,
+    "weather": false,
+    "latitude": null,
+    "longitude": null,
+    "match_date": null,
+    "kickoff_hour": 15
+  }
+}
